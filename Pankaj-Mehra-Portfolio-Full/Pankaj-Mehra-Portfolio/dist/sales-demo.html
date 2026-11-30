@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-commerce Sales Analysis | Pankaj Mehra</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf8ef;color:#1d2528;font:16px/1.5 system-ui,sans-serif}main{width:min(1120px,94%);margin:32px auto 60px}header,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}h1{font-size:clamp(32px,5vw,56px);line-height:1.05;margin:28px 0 6px;letter-spacing:-.04em}h2{font-size:20px;margin:0 0 14px}p{margin:8px 0 20px}a{color:#125b56}button,article,details{border:2px solid #21272a;border-radius:6px;box-shadow:3px 3px #21272a}button{background:#ffda45;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer}button:active{transform:translate(2px,2px)}.grid,.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}.metrics{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}article,details{padding:18px;background:#fffefa}.metrics article{background:#d2eee5}.metrics strong{display:block;font-size:clamp(19px,2vw,25px);line-height:1.25;margin-top:6px}.bar{height:9px;background:#42a8a0;border-radius:3px;margin:4px 0 10px}.row{display:flex;justify-content:space-between;gap:10px}.pie{width:142px;aspect-ratio:1;border-radius:50%;margin:0 auto 14px}.swatch{display:inline-block;width:12px;height:12px;margin-right:7px}.chart{display:block;width:100%;height:auto}details{margin:14px 0}summary{cursor:pointer;font-weight:700}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;margin:10px 0}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #d8ded9;white-space:nowrap;font-variant-numeric:tabular-nums}caption{text-align:left;font-weight:700;margin-top:12px}@media(max-width:700px){.grid{grid-template-columns:1fr}}
+
+main{width:min(1440px,95%);margin:14px auto 30px}
+nav{font-size:14px}
+h1{font-size:clamp(24px,3vw,38px);margin:12px 0 2px}
+header p{margin:4px 0;font-size:15px}
+button{padding:6px 12px}
+.grid,.metrics{gap:12px;margin:12px 0}
+.metrics article{padding:9px 12px;font-size:14px}
+.metrics strong{font-size:clamp(17px,1.6vw,22px);margin-top:2px}
+.grid article{padding:12px 15px;min-width:0}
+.grid h2{font-size:17px;margin:0 0 7px}
+.grid .row{font-size:14px}
+.bar{height:6px;margin:2px 0 4px}
+.chart{height:clamp(125px,21vh,190px)}
+@media(min-width:701px){
+ .metrics{grid-template-columns:1fr .68fr 1fr 1.3fr 1.25fr}
+ .grid article:nth-child(2){display:grid;grid-template-columns:minmax(85px,.7fr) 1fr;align-content:center;column-gap:16px}
+ .grid article:nth-child(2) h2{grid-column:1/-1}
+ .pie{grid-row:span 3;align-self:center;width:min(100%,120px);margin:0 auto}
+ .pie~.row{align-items:center}
+}
+@media(max-width:700px){
+ main{width:calc(100% - 28px)}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .metrics article:last-child{grid-column:1/-1}
+ .chart{height:auto}
+}
+</style><link rel="stylesheet" href="demo-frame.css">
+<main><nav><a href="./#projects">← Projects</a><a href="notepad-demo.html">Notepad demo →</a><a href="https://github.com/PANAKAJ01/Python-Project/tree/main/E-Commerce%20Sales%20Analysis" target="_blank" rel="noopener">Python source ↗</a></nav>
+<h1>E-commerce Sales Analysis</h1><header><p>500 simulated orders · January–August 2024 · USD</p><button id="generate">Generate new orders</button></header>
+<div id="results"></div></main><script src="sales-demo.js"></script></html>
